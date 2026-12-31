@@ -27,7 +27,7 @@ jobs:
         run: |
           npm install
           npm run build --if-present
-          
+          npm run test --if-present
 
       - name: Upload artifact for deployment job
         uses: actions/upload-artifact@v4
@@ -51,9 +51,9 @@ jobs:
       - name: Login to Azure
         uses: azure/login@v2
         with:
-          client-id: ${{ secrets.AZUREAPPSERVICE_CLIENTID_6025F39B6C514773ABA31967A5CBE6CA }}
-          tenant-id: ${{ secrets.AZUREAPPSERVICE_TENANTID_4B7612AB1BF24481B487F6892D7FE19A }}
-          subscription-id: ${{ secrets.AZUREAPPSERVICE_SUBSCRIPTIONID_FEC5907AC9C7464BB88877790D5ECA40 }}
+          client-id: ${{ secrets.AZUREAPPSERVICE_CLIENTID_64B379DC19EA44B48443DBDB06CF8E0B }}
+          tenant-id: ${{ secrets.AZUREAPPSERVICE_TENANTID_4BF001942FBB443A9C7929ADFD69C14E }}
+          subscription-id: ${{ secrets.AZUREAPPSERVICE_SUBSCRIPTIONID_334D967DCB2948A5812092F4C1C12CF5 }}
 
       - name: 'Deploy to Azure Web App'
         id: deploy-to-webapp
